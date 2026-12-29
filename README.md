@@ -27,12 +27,19 @@
 
 ## Featured Engineering Work
 
+### Enterprise operations
+I build offline tools for reviewing SAP exports. [SAP BASIS Evidence Kit](https://github.com/Ajayprakashk7/sap-basis-evidence-kit) compares health reports. [SAP Import Guard](https://github.com/Ajayprakashk7/sap-import-guard) checks transport queues against import history. Both use synthetic examples and leave operational decisions to the reviewer.
+
+### Developer tools
+[ManifestSift](https://github.com/Ajayprakashk7/manifestsift) checks agent configuration files. [MatrixContract](https://github.com/Ajayprakashk7/MatrixContract) checks whether required GitHub Actions jobs and steps ran.
+
+
 ### 🛍️ TheCouponsPort
 AI-powered price intelligence and coupon discovery for Indian and UAE e-commerce.
 
 **Next.js · TypeScript · PostgreSQL · Supabase · Redis · AI · Scraping · Vercel**
 
-→ [Repository](https://github.com/Ajayprakashk7/TheCouponsPort)
+Private product. I work on price history, product matching and offer comparisons.
 
 ### 🌌 Solar System Emulator
 Interactive 3D solar-system visualization using real astronomical data and optimized WebGL rendering.
@@ -44,7 +51,7 @@ Interactive 3D solar-system visualization using real astronomical data and optim
 ### 🛒 Retail DB & Redis Cart
 Backend-focused retail system exploring relational data modeling, caching, and cart performance.
 
-**PostgreSQL · Redis · Backend Architecture**
+**MySQL 8 · Redis · Python**
 
 → [Repository](https://github.com/Ajayprakashk7/Retail-DB-and-Redis-Cart)
 

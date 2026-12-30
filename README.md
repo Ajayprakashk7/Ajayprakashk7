@@ -55,6 +55,28 @@ Computer-vision and ML project for real-time gesture recognition and communicati
 
 → [Repository](https://github.com/Ajayprakashk7/sign-language-translation)
 
+## Open-Source Tools I Maintain
+
+Production-grade, offline-first tools for problems existing open source had missed — MIT, tested, CI on Node 20/22/24.
+
+### Agent Security & Permissions
+- **[allowforge](https://github.com/Ajayprakashk7/allowforge)** — approval-policy compiler for coding agents: turns Claude Code/Codex approval history into least-privilege permission rules, replay-proven (73% fewer prompts on sample, dangerous commands still gated).
+- **[ManifestSift](https://github.com/Ajayprakashk7/manifestsift)** — security scanner for MCP servers and agent skills, on the GitHub Marketplace; SARIF, baselines, HTML reports.
+- **[oss-eligibility-check](https://github.com/Ajayprakashk7/oss-eligibility-check)** — measures Anthropic/OpenAI open-source programme bars honestly: PASS / FAIL / UNKNOWN, never guessed.
+
+### SAP BASIS & Security Suite
+Offline evidence tools from standard exports — missing data is UNKNOWN, never silently OK.
+- **[sap-import-guard](https://github.com/Ajayprakashk7/sap-import-guard)** — prove which transport wins before importing to PRD: overtaker/downgrade simulation, safe import plan.
+- **[sap-refresh-guard](https://github.com/Ajayprakashk7/sap-refresh-guard)** — prove a refreshed target cannot reach production before you open it.
+- **[sap-sod-open](https://github.com/Ajayprakashk7/sap-sod-open)** — segregation-of-duties and critical-access analysis at authorization-value level, without GRC.
+- **[sap-patch-guard](https://github.com/Ajayprakashk7/sap-patch-guard)** — Security Patch Day applicability, SLA ageing and audit evidence per system.
+- **[sap-basis-evidence-kit](https://github.com/Ajayprakashk7/sap-basis-evidence-kit)** — daily BASIS checks as anonymised evidence reports, not screenshots.
+- **[sap-idoc-triage](https://github.com/Ajayprakashk7/sap-idoc-triage)** — IDoc error root-cause clustering with retry safety and duplicate-posting detection.
+
+### Language Tooling
+- **[indic-text-audit](https://github.com/Ajayprakashk7/indic-text-audit)** — finds Indic encoding variants (Malayalam chillu, nukta, joiners) that break search and dedupe.
+- **[malayalam-caption-kit](https://github.com/Ajayprakashk7/malayalam-caption-kit)** — grapheme-safe Malayalam subtitle QC, reflow and ASS styling, fully offline.
+
 ## Open Source Contributions
 
 I contribute to upstream projects with a focus on reliability, maintainable fixes, and practical test coverage.
